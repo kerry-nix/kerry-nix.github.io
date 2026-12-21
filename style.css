@@ -228,3 +228,47 @@ html { scroll-behavior: smooth; }
 /* Photo */
 .avatar { display: block; width: 150px; height: 150px; margin-top: 24px; border-radius: 50%; object-fit: cover; border: 3px solid var(--card); box-shadow: var(--shadow); }
 @media (max-width: 720px) { .avatar { width: 110px; height: 110px; margin-top: 16px; } }
+
+/* Teaching */
+.course-list { margin: 0 0 16px 0; padding-left: 20px; color: var(--muted); font-size: 0.95rem; }
+.schedule { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 0.95rem; }
+.schedule th { text-align: left; font-size: 0.85rem; font-weight: 600; color: var(--faint); }
+.schedule th, .schedule td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.schedule th:first-child, .schedule td:first-child { width: 64px; color: var(--faint); }
+.schedule strong { font-weight: 600; }
+.schedule .detail { margin-top: 0; }
+.course-list li { margin-bottom: 6px; }
+@media (max-width: 420px) {
+    .topbar-inner { gap: 8px; }
+    .brand { font-size: 1.1rem; white-space: nowrap; }
+    .tabs a { padding: 5px 8px; font-size: 0.8rem; }
+}
+
+/* Projects */
+.projects { margin-bottom: 36px; }
+.projects h2 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; margin: 0 0 16px 0; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding-bottom: 20px;
+    color: var(--ink);
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.card-art { display: block; width: 100%; margin-bottom: 16px; background: var(--accent-soft); }
+.card-art .l { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.card-art .f { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0.3; stroke-dasharray: 4 5; }
+.card-art .d { fill: var(--accent); }
+.card-art .o { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 3; }
+.card-art .s { fill: var(--accent); opacity: 0.18; }
+.card-title { padding: 0 20px; font-weight: 600; line-height: 1.4; }
+.card-text { padding: 4px 20px 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+@media (max-width: 560px) {
+    html { scroll-padding-top: 110px; }
+    .topbar-inner { flex-direction: column; align-items: stretch; gap: 8px; }
+    .tabs { justify-content: space-between; }
+}
